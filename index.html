@@ -27,49 +27,48 @@
         <!-- Configure Tailwind font family -->
         <style type="text/tailwindcss">
             @theme {
-        --color-azure-50: #f3f7fb;
-        --color-azure-100: #e3ebf6;
-        --color-azure-200: #cdddf0;
-        --color-azure-300: #aac7e6;
-        --color-azure-400: #82aad8;
-        --color-azure-500: #648dcd;
-        --color-azure-600: #5175bf;
-        --color-azure-700: #4561ab;
-        --color-azure-800: #3e528f;
-        --color-azure-900: #364672;
-        --color-azure-950: #252d46;
-    }
+                --color-azure-50: #F6F7FB;
+                --color-azure-100: #E7E9F4;
+                --color-azure-200: #D5D8EB;
+                --color-azure-300: #BABEDE;
+                --color-azure-400: #949CCD;
+                --color-azure-500: #7A88C1;
+                --color-azure-600: #6376B7;
+                --color-azure-700: #4561AB;
+                --color-azure-800: #3B508C;
+                --color-azure-900: #334372;
+                --color-azure-950: #222842;
+            }
+            :root {
+                --color-azure-50: #F6F7FB;
+                --color-azure-100: #E7E9F4;
+                --color-azure-200: #D5D8EB;
+                --color-azure-300: #BABEDE;
+                --color-azure-400: #949CCD;
+                --color-azure-500: #7A88C1;
+                --color-azure-600: #6376B7;
+                --color-azure-700: #4561AB;
+                --color-azure-800: #3B508C;
+                --color-azure-900: #334372;
+                --color-azure-950: #222842;
+            }       
 
-        :root {
-        --color-azure-50: #f3f7fb;
-        --color-azure-100: #e3ebf6;
-        --color-azure-200: #cdddf0;
-        --color-azure-300: #aac7e6;
-        --color-azure-400: #82aad8;
-        --color-azure-500: #648dcd;
-        --color-azure-600: #5175bf;
-        --color-azure-700: #4461AB;
-        --color-azure-800: #3e528f;
-        --color-azure-900: #364672;
-        --color-azure-950: #252d46;
-    }
+            @font-face {
+                font-family: 'Boiga';
+                src: local('Boiga OutlineB'), local('Boiga-OutlineB'),
+                    url('Boiga-OutlineB.woff2') format('woff2'),
+                    url('Boiga-OutlineB.woff') format('woff'),
+                    url('Boiga-OutlineB.ttf') format('truetype');
+                font-weight: normal;
+                font-style: normal;
+            }
 
-    @font-face {
-        font-family: 'Boiga';
-        src: local('Boiga OutlineB'), local('Boiga-OutlineB'),
-            url('Boiga-OutlineB.woff2') format('woff2'),
-            url('Boiga-OutlineB.woff') format('woff'),
-            url('Boiga-OutlineB.ttf') format('truetype');
-        font-weight: normal;
-        font-style: normal;
-    }
-
-    .boiga {
-        font-family: 'Boiga', sans-serif;
-        font-style: normal;
-        font-weight: 100;
-    }
-</style>
+            .boiga {
+                font-family: 'Boiga', sans-serif;
+                font-style: normal;
+                font-weight: 100;
+            }
+        </style>
     </head>
 
     <body class="bg-white text-white font-sans overflow-x-hidden">
