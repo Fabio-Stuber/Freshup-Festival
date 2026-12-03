@@ -5,6 +5,19 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Freshup Festival</title>
+        <link rel="icon" type="image/svg+xml" href="icon.svg" />
+
+        <meta name="description" content="Jugendanlass zum Reformationsjubiläum | 10. und 11. Juni 2028 · Markthalle Langenthal" />
+        <meta name="robots" content="index, follow" />
+
+        <!-- Open-Graph -->
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Freshup Festival" />
+        <meta property="og:description" content="Jugendanlass zum Reformationsjubiläum | 10. und 11. Juni 2028 · Markthalle Langenthal" />
+        <meta property="og:url" content="https://www.freshup-festival.ch/" />
+        <meta property="og:image" content="https://www.freshup-festival.ch/OG_FreshUp.png" />
+        <meta property="og:locale" content="de_CH" />
+
         <!-- Load Google Font: Inter -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -220,10 +233,10 @@
                 <!-- Countdown Timer Container -->
                 <div id="countdown-wrapper" class="max-w-3xl mx-auto">
                     <!-- Active Countdown Grid -->
-                    <div id="countdown-grid" class="grid grid-cols-4 gap-4">
+                    <div id="countdown-grid" class="grid grid-cols-4 gap-2">
 
                         <!-- Days Card -->
-                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6">
+                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6 aspect-square">
                             <div id="days" class="boiga text-3xl sm:text-5xl md:text-6xl font-extrabold text-white tabular-nums">
                                 000
                             </div>
@@ -233,7 +246,7 @@
                         </div>
 
                         <!-- Hours Card -->
-                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6">
+                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6 aspect-square">
                             <div id="hours" class="boiga text-3xl sm:text-5xl md:text-6xl font-extrabold text-white tabular-nums">
                                 000
                             </div>
@@ -243,7 +256,7 @@
                         </div>
 
                         <!-- Minutes Card -->
-                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6">
+                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6 aspect-square">
                             <div id="minutes" class="boiga text-3xl sm:text-5xl md:text-6xl font-extrabold text-white tabular-nums">
                                 00
                             </div>
@@ -254,7 +267,7 @@
 
 
                         <!-- Seconds Card -->
-                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6">
+                        <div class="group relative rounded-2xl bg-azure-700/80 backdrop-blur-lg flex flex-col items-center justify-center text-center p-6 aspect-square">
                             <div id="seconds" class="boiga text-3xl sm:text-5xl md:text-6xl font-extrabold text-white tabular-nums">
                                 000
                             </div>
@@ -266,7 +279,7 @@
                     </div>
 
                     <!-- Expired State Banner (Hidden until target date is reached) -->
-                    <div id="expired-message" class="hidden rounded-2xl bg-gradient-to-r from-azure-900 via-azure-900/80 to-azure-900/80 border border-azure-400/40 backdrop-blur-xl p-8 shadow-2xl">
+                    <div id="expired-message" class="hidden rounded-2xl bg-azure-700/80 backdrop-blur-xl p-6 shadow-2xl">
                         <h2 class="text-2xl sm:text-3xl font-bold text-white">
                             Der Moment ist gekommen!
                         </h2>
@@ -284,6 +297,7 @@
         <script>
             document.addEventListener('DOMContentLoaded', () => {
                 const targetTimestamp = new Date('2028-06-10T12:00:00').getTime();
+                // const targetTimestamp = new Date('2026-12-03T12:00:00').getTime();
 
                 const daysElement = document.getElementById('days');
                 const hoursElement = document.getElementById('hours');
